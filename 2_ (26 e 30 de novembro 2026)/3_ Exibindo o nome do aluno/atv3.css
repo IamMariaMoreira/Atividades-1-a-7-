@@ -1,0 +1,12 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.botoes{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+}
+
